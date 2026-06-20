@@ -1,6 +1,6 @@
 // sw.js - Service Worker para Arlety Camero
 
-const CACHE_NAME = 'arletycamero-v1';
+const CACHE_NAME = 'arletycamero-v59';
 const urlsToCache = [
   '/arletycamero/',
   '/arletycamero/index.html',
